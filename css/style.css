@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+a{
+    text-decoration: none;
+}
+img{
+    vertical-align: middle;
+}
+ul, li, ol{
+    list-style: none;
+}
+#lightbox{
+   padding: 50px 0;
+   background: url(../images/banner.jpg) no-repeat center;
+   
+}
+
+/*venubox part*/
+#venobox{
+    padding: 200px;
+    background-color: antiquewhite;
+}
+.vediobox{
+    padding: 195px 0;
+    background-image: url(../images/pexels-stuart-robinson-461411873-33850374.jpg);
+    color: #ffff !important;
+    font-size: 50px;
+    text-align: center;
+}
+.vediobox i{
+    font-size: 100px;
+    color: #ffff;
+    text-align: center;
+
+}
